@@ -1,0 +1,17 @@
+# Dataset images and labels (too large for git - ~6GB)
+train/
+test/
+cls_4way/
+
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Ultralytics cache
+*.cache
+
+# Misc
+.DS_Store
+Thumbs.db
